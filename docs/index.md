@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-04
+# 📰 AI 博客每日精选 — 2026-12-05
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Creating tables and data entry in Datasette (Datasette Advent Day 3)**
+🥇 **Quoting Joint statement from OpenAI and Anthropic**
 
-[Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) — simonwillison.net · 18 小时前 · 📝 其他
+[Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — simonwillison.net · 15 分钟前 · 📝 其他
 
-> Creating tables and data entry in Datasette (Datasette Advent Day 3)
+> Quoting Joint statement from OpenAI and Anthropic
 
-🥈 **datasette-graphql 3.1a0**
+🥈 **Quoting Lawrence Lessig**
 
-[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — simonwillison.net · 23 小时前 · 📝 其他
+[Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — simonwillison.net · 12 小时前 · 📝 其他
 
-> datasette-graphql 3.1a0
+> Quoting Lawrence Lessig
 
-🥉 **Quoting Matthew Prince**
+🥉 **Talk Python: Hello Python 3.15, now we can use 3.11**
 
-[Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) — simonwillison.net · 1 天前 · 📝 其他
+[Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) — simonwillison.net · 18 小时前 · 📝 其他
 
-> Quoting Matthew Prince
+> Talk Python: Hello Python 3.15, now we can use 3.11
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 82/92 | 2508 篇 → 36 篇 | 48h | **15 篇** |
+| 80/92 | 2435 篇 → 28 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. Creating tables and data entry in Datasette (Datasette Advent Day 3)
+### 1. Quoting Joint statement from OpenAI and Anthropic
 
-[Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
+[Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — **simonwillison.net** · 15 分钟前 · ⭐ 15/30
+
+> Quoting Joint statement from OpenAI and Anthropic
+
+---
+
+### 2. Quoting Lawrence Lessig
+
+[Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — **simonwillison.net** · 12 小时前 · ⭐ 15/30
+
+> Quoting Lawrence Lessig
+
+---
+
+### 3. Talk Python: Hello Python 3.15, now we can use 3.11
+
+[Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
+
+> Talk Python: Hello Python 3.15, now we can use 3.11
+
+---
+
+### 4. Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
+
+[Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
+
+> Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)
+
+---
+
+### 5. November sponsors-only newsletter
+
+[November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) — **simonwillison.net** · 23 小时前 · ⭐ 15/30
+
+> November sponsors-only newsletter
+
+---
+
+### 6. Creating tables and data entry in Datasette (Datasette Advent Day 3)
+
+[Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Creating tables and data entry in Datasette (Datasette Advent Day 3)
 
 ---
 
-### 2. datasette-graphql 3.1a0
+### 7. datasette-graphql 3.1a0
 
-[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — **simonwillison.net** · 23 小时前 · ⭐ 15/30
+[datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > datasette-graphql 3.1a0
 
 ---
 
-### 3. Quoting Matthew Prince
+### 8. AI mathematics does not rely on brute force
 
-[Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Quoting Matthew Prince
-
----
-
-### 4. Datasette Charts: Datasette Advent Day 2
-
-[Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Datasette Charts: Datasette Advent Day 2
-
----
-
-### 5. datasette 1.0a47
-
-[datasette 1.0a47](https://simonwillison.net/2026/Dec/2/datasette/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> datasette 1.0a47
-
----
-
-### 6. AI mathematics does not rely on brute force
-
-[AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/) — **seangoedecke.com** · 18 小时前 · ⭐ 15/30
+[AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
 
 > AI mathematics does not rely on brute force
 
 ---
 
-### 7. Joint Statement on Transition to Post-Quantum Cryptography
+### 9. OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement
 
-[Joint Statement on Transition to Post-Quantum Cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/) — **daringfireball.net** · 9 分钟前 · ⭐ 15/30
 
-> Joint Statement on Transition to Post-Quantum Cryptography
-
----
-
-### 8. Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers
-
-[Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers
+> OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement
 
 ---
 
-### 9. Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee
+### 10. Jensen Huang’s Week Before Congress Went Terribly
 
-[Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee](https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006) — **daringfireball.net** · 17 小时前 · ⭐ 15/30
 
-> Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee
+> Jensen Huang’s Week Before Congress Went Terribly
 
 ---
 
-### 10. Pluralistic: Regulating, fast and slow (04 Dec 2026)
+### 11. Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)
 
-[Pluralistic: Regulating, fast and slow (04 Dec 2026)](https://pluralistic.net/2026/12/04/quick-fixes/) — **pluralistic.net** · 5 小时前 · ⭐ 15/30
+[Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)](https://pluralistic.net/2026/12/05/thank-you-come-again/) — **pluralistic.net** · 4 小时前 · ⭐ 15/30
+
+> Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)
+
+---
+
+### 12. Pluralistic: Regulating, fast and slow (04 Dec 2026)
+
+[Pluralistic: Regulating, fast and slow (04 Dec 2026)](https://pluralistic.net/2026/12/04/quick-fixes/) — **pluralistic.net** · 1 天前 · ⭐ 15/30
 
 > Pluralistic: Regulating, fast and slow (04 Dec 2026)
 
 ---
 
-### 11. Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)
+### 13. Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆
 
-[Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)](https://pluralistic.net/2026/12/03/eating-the-elephant/) — **pluralistic.net** · 1 天前 · ⭐ 15/30
+[Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆](https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/) — **shkspr.mobi** · 5 小时前 · ⭐ 15/30
 
-> Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)
+> Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆
 
 ---
 
-### 12. Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆
+### 14. Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆
 
-[Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆](https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/) — **shkspr.mobi** · 5 小时前 · ⭐ 15/30
+[Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆](https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
 
 > Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆
 
 ---
 
-### 13. The Internet of Letterboxes - ZG-102ZM review ★★★☆☆
+### 15. Fun fact: HTML DOM addEventListener discards duplicates
 
-[The Internet of Letterboxes - ZG-102ZM review ★★★☆☆](https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
+[Fun fact: HTML DOM addEventListener discards duplicates](https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/) — **devblogs.microsoft.com/oldnewthing** · 1 天前 · ⭐ 15/30
 
-> The Internet of Letterboxes - ZG-102ZM review ★★★☆☆
-
----
-
-### 14. What does Windows “posix-style delete” mean, and how do I get it?
-
-[What does Windows “posix-style delete” mean, and how do I get it?](https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/) — **devblogs.microsoft.com/oldnewthing** · 1 天前 · ⭐ 15/30
-
-> What does Windows “posix-style delete” mean, and how do I get it?
+> Fun fact: HTML DOM addEventListener discards duplicates
 
 ---
 
-### 15. Visualizing post-quantum key sizes
-
-[Visualizing post-quantum key sizes](https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/) — **johndcook.com** · 2 小时前 · ⭐ 15/30
-
-> Visualizing post-quantum key sizes
-
----
-
-*生成于 2026-12-04 18:29 | 扫描 82 源 → 获取 2508 篇 → 精选 15 篇*
+*生成于 2026-12-05 18:29 | 扫描 80 源 → 获取 2435 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
