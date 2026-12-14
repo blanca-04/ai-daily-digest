@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-13
+# 📰 AI 博客每日精选 — 2026-12-14
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)**
+🥇 **shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)**
 
-[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — simonwillison.net · 1 小时前 · 📝 其他
+[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — simonwillison.net · 1 小时前 · 📝 其他
+
+> shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+
+🥈 **GPT-6.3 Astra is a beast at video creation and 3D modeling**
+
+[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — simonwillison.net · 3 小时前 · 📝 其他
+
+> GPT-6.3 Astra is a beast at video creation and 3D modeling
+
+🥉 **Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)**
+
+[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — simonwillison.net · 1 天前 · 📝 其他
 
 > Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
-
-🥈 **datasette-auth-atproto 0.1**
-
-[datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — simonwillison.net · 2 小时前 · 📝 其他
-
-> datasette-auth-atproto 0.1
-
-🥉 **Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)**
-
-[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — simonwillison.net · 1 天前 · 📝 其他
-
-> Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 82/92 | 2516 篇 → 31 篇 | 48h | **15 篇** |
+| 81/92 | 2490 篇 → 20 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
+### 1. shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
 
-[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — **simonwillison.net** · 1 小时前 · ⭐ 15/30
+[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — **simonwillison.net** · 1 小时前 · ⭐ 15/30
+
+> shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+
+---
+
+### 2. GPT-6.3 Astra is a beast at video creation and 3D modeling
+
+[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — **simonwillison.net** · 3 小时前 · ⭐ 15/30
+
+> GPT-6.3 Astra is a beast at video creation and 3D modeling
+
+---
+
+### 3. Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
+
+[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
 
 ---
 
-### 2. datasette-auth-atproto 0.1
+### 4. datasette-auth-atproto 0.1
 
-[datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — **simonwillison.net** · 2 小时前 · ⭐ 15/30
+[datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > datasette-auth-atproto 0.1
 
 ---
 
-### 3. Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
+### 5. Software bugs are socially constructed
 
-[Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)
-
----
-
-### 4. GPT-6.3 Astra
-
-[GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> GPT-6.3 Astra
-
----
-
-### 5. datasette-graphql 3.2a0
-
-[datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> datasette-graphql 3.2a0
-
----
-
-### 6. Unpatched critical vulnerabilities in orjson
-
-[Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Unpatched critical vulnerabilities in orjson
-
----
-
-### 7. Flashing the NanoVNA DipStick Firmware for a modern VNA UI
-
-[Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/) — **jeffgeerling.com** · 1 天前 · ⭐ 15/30
-
-> Flashing the NanoVNA DipStick Firmware for a modern VNA UI
-
----
-
-### 8. Dragon Labs CR-8 8-channel SDR is great for RF experiments
-
-[Dragon Labs CR-8 8-channel SDR is great for RF experiments](https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/) — **jeffgeerling.com** · 1 天前 · ⭐ 15/30
-
-> Dragon Labs CR-8 8-channel SDR is great for RF experiments
-
----
-
-### 9. Software bugs are socially constructed
-
-[Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/) — **seangoedecke.com** · 1 小时前 · ⭐ 15/30
+[Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
 
 > Software bugs are socially constructed
 
 ---
 
-### 10. Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+### 6. AI cyberattacks will be good for software engineers
 
-[Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model](https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/) — **krebsonsecurity.com** · 1 天前 · ⭐ 15/30
+[AI cyberattacks will be good for software engineers](https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
 
-> Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+> AI cyberattacks will be good for software engineers
 
 ---
 
-### 11. Copilot Money
+### 7. Copilot Money
 
-[Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING) — **daringfireball.net** · 1 小时前 · ⭐ 15/30
+[Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > Copilot Money
 
 ---
 
-### 12. SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings
+### 8. SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings
 
-[SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) — **daringfireball.net** · 6 小时前 · ⭐ 15/30
+[SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings
 
 ---
 
-### 13. Original 2007 iPhone OS 1.0, Emulated on the Web
+### 9. Original 2007 iPhone OS 1.0, Emulated on the Web
 
-[Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/) — **daringfireball.net** · 7 小时前 · ⭐ 15/30
+[Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > Original 2007 iPhone OS 1.0, Emulated on the Web
 
 ---
 
-### 14. ‘Rebuild What, Exactly?’
+### 10. Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)
 
-[‘Rebuild What, Exactly?’](https://samhenri.gold/blog/20261209-rebuild-what-exactly/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)](https://pluralistic.net/2026/12/12/vaderism/) — **pluralistic.net** · 1 天前 · ⭐ 15/30
 
-> ‘Rebuild What, Exactly?’
-
----
-
-### 15. Loud
-
-[Loud](https://idiallo.com/blog/loud) — **idiallo.com** · 1 天前 · ⭐ 15/30
-
-> Loud
+> Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)
 
 ---
 
-*生成于 2026-12-13 01:37 | 扫描 82 源 → 获取 2516 篇 → 精选 15 篇*
+### 11. RSS to LinkedIn
+
+[RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) — **shkspr.mobi** · 12 小时前 · ⭐ 15/30
+
+> RSS to LinkedIn
+
+---
+
+### 12. Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★
+
+[Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
+
+> Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★
+
+---
+
+### 13. Bullying works
+
+[Bullying works](https://xeiaso.net/blog/2026/bullying-works/) — **xeiaso.net** · 1 天前 · ⭐ 15/30
+
+> Bullying works
+
+---
+
+### 14. A Language For Nobody
+
+[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/) — **lucumr.pocoo.org** · 1 天前 · ⭐ 15/30
+
+> A Language For Nobody
+
+---
+
+### 15. ERH and abc
+
+[ERH and abc](https://www.johndcook.com/blog/2026/12/12/erh-and-abc/) — **johndcook.com** · 1 天前 · ⭐ 15/30
+
+> ERH and abc
+
+---
+
+*生成于 2026-12-14 01:25 | 扫描 81 源 → 获取 2490 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
