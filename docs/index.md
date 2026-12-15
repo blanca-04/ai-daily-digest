@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-14
+# 📰 AI 博客每日精选 — 2026-12-15
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)**
+🥇 **Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)**
 
-[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — simonwillison.net · 1 小时前 · 📝 其他
+[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) — simonwillison.net · 7 小时前 · 📝 其他
 
-> shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+> Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
 
-🥈 **GPT-6.3 Astra is a beast at video creation and 3D modeling**
+🥈 **Quoting Sarah Drasner**
 
-[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — simonwillison.net · 3 小时前 · 📝 其他
+[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) — simonwillison.net · 8 小时前 · 📝 其他
 
-> GPT-6.3 Astra is a beast at video creation and 3D modeling
+> Quoting Sarah Drasner
 
-🥉 **Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)**
+🥉 **sqlite-utils 4.4**
 
-[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — simonwillison.net · 1 天前 · 📝 其他
+[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) — simonwillison.net · 8 小时前 · 📝 其他
 
-> Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
+> sqlite-utils 4.4
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 81/92 | 2490 篇 → 20 篇 | 48h | **15 篇** |
+| 82/92 | 2564 篇 → 27 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+### 1. Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
 
-[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — **simonwillison.net** · 1 小时前 · ⭐ 15/30
+[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) — **simonwillison.net** · 7 小时前 · ⭐ 15/30
+
+> Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
+
+---
+
+### 2. Quoting Sarah Drasner
+
+[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) — **simonwillison.net** · 8 小时前 · ⭐ 15/30
+
+> Quoting Sarah Drasner
+
+---
+
+### 3. sqlite-utils 4.4
+
+[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) — **simonwillison.net** · 8 小时前 · ⭐ 15/30
+
+> sqlite-utils 4.4
+
+---
+
+### 4. shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+
+[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
 
 ---
 
-### 2. GPT-6.3 Astra is a beast at video creation and 3D modeling
+### 5. GPT-6.3 Astra is a beast at video creation and 3D modeling
 
-[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — **simonwillison.net** · 3 小时前 · ⭐ 15/30
+[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > GPT-6.3 Astra is a beast at video creation and 3D modeling
 
 ---
 
-### 3. Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
+### 6. The Xserve RAID Battery Module has an iBook G3 battery inside
 
-[Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[The Xserve RAID Battery Module has an iBook G3 battery inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/) — **jeffgeerling.com** · 8 小时前 · ⭐ 15/30
 
-> Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)
-
----
-
-### 4. datasette-auth-atproto 0.1
-
-[datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> datasette-auth-atproto 0.1
+> The Xserve RAID Battery Module has an iBook G3 battery inside
 
 ---
 
-### 5. Software bugs are socially constructed
+### 7. [Sponsor] WorkOS: Give AI Agents Their Own Identity
 
-[Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
+[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026) — **daringfireball.net** · 5 小时前 · ⭐ 15/30
 
-> Software bugs are socially constructed
-
----
-
-### 6. AI cyberattacks will be good for software engineers
-
-[AI cyberattacks will be good for software engineers](https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
-
-> AI cyberattacks will be good for software engineers
+> [Sponsor] WorkOS: Give AI Agents Their Own Identity
 
 ---
 
-### 7. Copilot Money
+### 8. By the Way, Those Siri AI By-the-Way’s Suck
 
-[Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[By the Way, Those Siri AI By-the-Way’s Suck](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) — **daringfireball.net** · 6 小时前 · ⭐ 15/30
 
-> Copilot Money
-
----
-
-### 8. SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings
-
-[SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings
+> By the Way, Those Siri AI By-the-Way’s Suck
 
 ---
 
-### 9. Original 2007 iPhone OS 1.0, Emulated on the Web
+### 9. Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’
 
-[Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) — **daringfireball.net** · 9 小时前 · ⭐ 15/30
 
-> Original 2007 iPhone OS 1.0, Emulated on the Web
-
----
-
-### 10. Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)
-
-[Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)](https://pluralistic.net/2026/12/12/vaderism/) — **pluralistic.net** · 1 天前 · ⭐ 15/30
-
-> Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)
+> Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’
 
 ---
 
-### 11. RSS to LinkedIn
+### 10. Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch
 
-[RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) — **shkspr.mobi** · 12 小时前 · ⭐ 15/30
+[Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch](https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/) — **daringfireball.net** · 11 小时前 · ⭐ 15/30
+
+> Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch
+
+---
+
+### 11. TinyHand
+
+[TinyHand](https://tinyhand.app/) — **daringfireball.net** · 12 小时前 · ⭐ 15/30
+
+> TinyHand
+
+---
+
+### 12. The Internet Archive: ‘Preserving 30 Years of Salon Journalism’
+
+[The Internet Archive: ‘Preserving 30 Years of Salon Journalism’](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/) — **daringfireball.net** · 13 小时前 · ⭐ 15/30
+
+> The Internet Archive: ‘Preserving 30 Years of Salon Journalism’
+
+---
+
+### 13. Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)
+
+[Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)](https://pluralistic.net/2026/12/14/filial-piety-2/) — **pluralistic.net** · 15 小时前 · ⭐ 15/30
+
+> Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)
+
+---
+
+### 14. Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆
+
+[Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆](https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/) — **shkspr.mobi** · 18 小时前 · ⭐ 15/30
+
+> Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆
+
+---
+
+### 15. RSS to LinkedIn
+
+[RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
 
 > RSS to LinkedIn
 
 ---
 
-### 12. Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★
-
-[Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
-
-> Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★
-
----
-
-### 13. Bullying works
-
-[Bullying works](https://xeiaso.net/blog/2026/bullying-works/) — **xeiaso.net** · 1 天前 · ⭐ 15/30
-
-> Bullying works
-
----
-
-### 14. A Language For Nobody
-
-[A Language For Nobody](https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/) — **lucumr.pocoo.org** · 1 天前 · ⭐ 15/30
-
-> A Language For Nobody
-
----
-
-### 15. ERH and abc
-
-[ERH and abc](https://www.johndcook.com/blog/2026/12/12/erh-and-abc/) — **johndcook.com** · 1 天前 · ⭐ 15/30
-
-> ERH and abc
-
----
-
-*生成于 2026-12-14 01:25 | 扫描 81 源 → 获取 2490 篇 → 精选 15 篇*
+*生成于 2026-12-15 07:08 | 扫描 82 源 → 获取 2564 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
