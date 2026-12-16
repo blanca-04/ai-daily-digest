@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-15
+# 📰 AI 博客每日精选 — 2026-12-16
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)**
+🥇 **Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)**
 
-[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) — simonwillison.net · 7 小时前 · 📝 其他
+[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) — simonwillison.net · 4 小时前 · 📝 其他
 
-> Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
+> Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
 
-🥈 **Quoting Sarah Drasner**
+🥈 **datasette-agent-sandbox-sprites 0.1a0**
 
-[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) — simonwillison.net · 8 小时前 · 📝 其他
+[datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) — simonwillison.net · 5 小时前 · 📝 其他
 
-> Quoting Sarah Drasner
+> datasette-agent-sandbox-sprites 0.1a0
 
-🥉 **sqlite-utils 4.4**
+🥉 **datasette-agent-sandbox 0.1a0**
 
-[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) — simonwillison.net · 8 小时前 · 📝 其他
+[datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/) — simonwillison.net · 5 小时前 · 📝 其他
 
-> sqlite-utils 4.4
+> datasette-agent-sandbox 0.1a0
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 82/92 | 2564 篇 → 27 篇 | 48h | **15 篇** |
+| 83/92 | 2594 篇 → 45 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
+### 1. Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
 
-[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) — **simonwillison.net** · 7 小时前 · ⭐ 15/30
+[Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) — **simonwillison.net** · 4 小时前 · ⭐ 15/30
+
+> Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)
+
+---
+
+### 2. datasette-agent-sandbox-sprites 0.1a0
+
+[datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) — **simonwillison.net** · 5 小时前 · ⭐ 15/30
+
+> datasette-agent-sandbox-sprites 0.1a0
+
+---
+
+### 3. datasette-agent-sandbox 0.1a0
+
+[datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/) — **simonwillison.net** · 5 小时前 · ⭐ 15/30
+
+> datasette-agent-sandbox 0.1a0
+
+---
+
+### 4. datasette-secrets 0.3a1
+
+[datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/) — **simonwillison.net** · 6 小时前 · ⭐ 15/30
+
+> datasette-secrets 0.3a1
+
+---
+
+### 5. Ask HN: How do I stop getting dumber
+
+[Ask HN: How do I stop getting dumber](https://simonwillison.net/2026/Dec/15/hn-50906511/) — **simonwillison.net** · 12 小时前 · ⭐ 15/30
+
+> Ask HN: How do I stop getting dumber
+
+---
+
+### 6. Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
+
+[Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)
 
 ---
 
-### 2. Quoting Sarah Drasner
+### 7. Quoting Sarah Drasner
 
-[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) — **simonwillison.net** · 8 小时前 · ⭐ 15/30
+[Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Quoting Sarah Drasner
 
 ---
 
-### 3. sqlite-utils 4.4
+### 8. sqlite-utils 4.4
 
-[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) — **simonwillison.net** · 8 小时前 · ⭐ 15/30
+[sqlite-utils 4.4](https://simonwillison.net/2026/Dec/14/sqlite-utils/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > sqlite-utils 4.4
 
 ---
 
-### 4. shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
+### 9. macOS 27 runs on Raspberry Pi 5 (bare metal XNU)
 
-[shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[macOS 27 runs on Raspberry Pi 5 (bare metal XNU)](https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/) — **jeffgeerling.com** · 44 分钟前 · ⭐ 15/30
 
-> shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)
-
----
-
-### 5. GPT-6.3 Astra is a beast at video creation and 3D modeling
-
-[GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> GPT-6.3 Astra is a beast at video creation and 3D modeling
+> macOS 27 runs on Raspberry Pi 5 (bare metal XNU)
 
 ---
 
-### 6. The Xserve RAID Battery Module has an iBook G3 battery inside
+### 10. The Xserve RAID Battery Module has an iBook G3 battery inside
 
-[The Xserve RAID Battery Module has an iBook G3 battery inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/) — **jeffgeerling.com** · 8 小时前 · ⭐ 15/30
+[The Xserve RAID Battery Module has an iBook G3 battery inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/) — **jeffgeerling.com** · 1 天前 · ⭐ 15/30
 
 > The Xserve RAID Battery Module has an iBook G3 battery inside
 
 ---
 
-### 7. [Sponsor] WorkOS: Give AI Agents Their Own Identity
+### 11. AI Attack Tools are Making Margin Calls on Tech Debt
 
-[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026) — **daringfireball.net** · 5 小时前 · ⭐ 15/30
+[AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — **krebsonsecurity.com** · 1 小时前 · ⭐ 15/30
+
+> AI Attack Tools are Making Margin Calls on Tech Debt
+
+---
+
+### 12. Apple Begins Mac Mini Final Assembly in Houston
+
+[Apple Begins Mac Mini Final Assembly in Houston](https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/) — **daringfireball.net** · 8 小时前 · ⭐ 15/30
+
+> Apple Begins Mac Mini Final Assembly in Houston
+
+---
+
+### 13. The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials
+
+[The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials](https://www.youtube.com/watch?v=6DPaNzHxq-w) — **daringfireball.net** · 10 小时前 · ⭐ 15/30
+
+> The Best Sign That Apple Has iPhone Duo Production Ramped Up: TV Commercials
+
+---
+
+### 14. [Sponsor] WorkOS: Give AI Agents Their Own Identity
+
+[[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > [Sponsor] WorkOS: Give AI Agents Their Own Identity
 
 ---
 
-### 8. By the Way, Those Siri AI By-the-Way’s Suck
+### 15. By the Way, Those Siri AI By-the-Way’s Suck
 
-[By the Way, Those Siri AI By-the-Way’s Suck](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) — **daringfireball.net** · 6 小时前 · ⭐ 15/30
+[By the Way, Those Siri AI By-the-Way’s Suck](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > By the Way, Those Siri AI By-the-Way’s Suck
 
 ---
 
-### 9. Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’
-
-[Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’](https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/) — **daringfireball.net** · 9 小时前 · ⭐ 15/30
-
-> Apple Newsroom: ‘Apple Expands Siri AI to Be Even More Helpful With 27.3 Software Updates’
-
----
-
-### 10. Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch
-
-[Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch](https://sixcolors.com/post/2026/12/apple-releases-27-3-updates-with-a-new-health-app-and-more-but-no-siri-recap/) — **daringfireball.net** · 11 小时前 · ⭐ 15/30
-
-> Apple’s 27.3 OS Releases Are Out, but They’re Punting to 27.4 (or Later) for Siri Recap and Live Rewind on Apple Watch
-
----
-
-### 11. TinyHand
-
-[TinyHand](https://tinyhand.app/) — **daringfireball.net** · 12 小时前 · ⭐ 15/30
-
-> TinyHand
-
----
-
-### 12. The Internet Archive: ‘Preserving 30 Years of Salon Journalism’
-
-[The Internet Archive: ‘Preserving 30 Years of Salon Journalism’](https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/) — **daringfireball.net** · 13 小时前 · ⭐ 15/30
-
-> The Internet Archive: ‘Preserving 30 Years of Salon Journalism’
-
----
-
-### 13. Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)
-
-[Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)](https://pluralistic.net/2026/12/14/filial-piety-2/) — **pluralistic.net** · 15 小时前 · ⭐ 15/30
-
-> Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)
-
----
-
-### 14. Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆
-
-[Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆](https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/) — **shkspr.mobi** · 18 小时前 · ⭐ 15/30
-
-> Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆
-
----
-
-### 15. RSS to LinkedIn
-
-[RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
-
-> RSS to LinkedIn
-
----
-
-*生成于 2026-12-15 07:08 | 扫描 82 源 → 获取 2564 篇 → 精选 15 篇*
+*生成于 2026-12-16 04:34 | 扫描 83 源 → 获取 2594 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
