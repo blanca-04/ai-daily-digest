@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-22
+# 📰 AI 博客每日精选 — 2026-12-23
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Quoting Artificial Analysis**
+🥇 **Quoting Boris Cherny**
 
-[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — simonwillison.net · 17 小时前 · 📝 其他
+[Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) — simonwillison.net · 6 小时前 · 📝 其他
 
-> Quoting Artificial Analysis
+> Quoting Boris Cherny
 
-🥈 **Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you**
+🥈 **Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)**
 
-[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — simonwillison.net · 17 小时前 · 📝 其他
+[Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) — simonwillison.net · 16 小时前 · 📝 其他
 
-> Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+> Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
 
-🥉 **Datasette Files (Datasette Advent Day 21)**
+🥉 **datasette-export-database 0.3a3**
 
-[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) — simonwillison.net · 20 小时前 · 📝 其他
+[datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/) — simonwillison.net · 16 小时前 · 📝 其他
 
-> Datasette Files (Datasette Advent Day 21)
+> datasette-export-database 0.3a3
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 83/92 | 2599 篇 → 28 篇 | 48h | **15 篇** |
+| 83/92 | 2602 篇 → 31 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. Quoting Artificial Analysis
+### 1. Quoting Boris Cherny
 
-[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — **simonwillison.net** · 17 小时前 · ⭐ 15/30
+[Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) — **simonwillison.net** · 6 小时前 · ⭐ 15/30
+
+> Quoting Boris Cherny
+
+---
+
+### 2. Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
+
+[Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) — **simonwillison.net** · 16 小时前 · ⭐ 15/30
+
+> Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)
+
+---
+
+### 3. datasette-export-database 0.3a3
+
+[datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/) — **simonwillison.net** · 16 小时前 · ⭐ 15/30
+
+> datasette-export-database 0.3a3
+
+---
+
+### 4. llm-anthropic 0.32
+
+[llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/) — **simonwillison.net** · 17 小时前 · ⭐ 15/30
+
+> llm-anthropic 0.32
+
+---
+
+### 5. asgi-gzip 0.4
+
+[asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/) — **simonwillison.net** · 17 小时前 · ⭐ 15/30
+
+> asgi-gzip 0.4
+
+---
+
+### 6. Quoting Artificial Analysis
+
+[Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Quoting Artificial Analysis
 
 ---
 
-### 2. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
+### 7. Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
 
-[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — **simonwillison.net** · 17 小时前 · ⭐ 15/30
+[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you
 
 ---
 
-### 3. Datasette Files (Datasette Advent Day 21)
+### 8. Datasette Files (Datasette Advent Day 21)
 
-[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) — **simonwillison.net** · 20 小时前 · ⭐ 15/30
+[Datasette Files (Datasette Advent Day 21)](https://simonwillison.net/2026/Dec/21/datasette-files/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Datasette Files (Datasette Advent Day 21)
 
 ---
 
-### 4. The <datasette-lite> Web Component (Datasette Advent Day 20)
+### 9. 2026 was another great year for this blog
 
-[The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> The <datasette-lite> Web Component (Datasette Advent Day 20)
-
----
-
-### 5. 2026 was another great year for this blog
-
-[2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/) — **seangoedecke.com** · 17 小时前 · ⭐ 15/30
+[2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
 
 > 2026 was another great year for this blog
 
 ---
 
-### 6. Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
+### 10. Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
 
-[Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) — **krebsonsecurity.com** · 18 小时前 · ⭐ 15/30
+[Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) — **krebsonsecurity.com** · 1 天前 · ⭐ 15/30
 
 > Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
 
 ---
 
-### 7. [Sponsor] Queue: Your New Contacts App
+### 11. [Sponsor] Queue: Your New Contacts App
 
-[[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post) — **daringfireball.net** · 17 小时前 · ⭐ 15/30
+[[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > [Sponsor] Queue: Your New Contacts App
 
 ---
 
-### 8. A Two-Minute Taste of Newsmax
+### 12. A Two-Minute Taste of Newsmax
 
-[A Two-Minute Taste of Newsmax](https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c) — **daringfireball.net** · 22 小时前 · ⭐ 15/30
+[A Two-Minute Taste of Newsmax](https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > A Two-Minute Taste of Newsmax
 
 ---
 
-### 9. What's that file on your computer?
+### 13. What's that file on your computer?
 
-[What's that file on your computer?](https://idiallo.com/blog/whats-that-file-on-your-computer) — **idiallo.com** · 9 小时前 · ⭐ 15/30
+[What's that file on your computer?](https://idiallo.com/blog/whats-that-file-on-your-computer) — **idiallo.com** · 1 天前 · ⭐ 15/30
 
 > What's that file on your computer?
 
 ---
 
-### 10. Write What You Understood, Don't Send a Copy and Paste
+### 14. Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆
 
-[Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste) — **idiallo.com** · 1 天前 · ⭐ 15/30
+[Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆](https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/) — **shkspr.mobi** · 4 小时前 · ⭐ 15/30
 
-> Write What You Understood, Don't Send a Copy and Paste
+> Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆
 
 ---
 
-### 11. Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆
+### 15. Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆
 
-[Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) — **shkspr.mobi** · 4 小时前 · ⭐ 15/30
+[Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
 
 > Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆
 
 ---
 
-### 12. Gadget Review: Cheap ZigBee Presence Detector ★★★★☆
-
-[Gadget Review: Cheap ZigBee Presence Detector ★★★★☆](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
-
-> Gadget Review: Cheap ZigBee Presence Detector ★★★★☆
-
----
-
-### 13. Proposal for Anubis v2's configuration parser via HCL
-
-[Proposal for Anubis v2's configuration parser via HCL](https://xeiaso.net/blog/2026/anubis-v2-hcl/) — **xeiaso.net** · 1 天前 · ⭐ 15/30
-
-> Proposal for Anubis v2's configuration parser via HCL
-
----
-
-### 14. Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering
-
-[Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering](https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/) — **devblogs.microsoft.com/oldnewthing** · 1 天前 · ⭐ 15/30
-
-> Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering
-
----
-
-### 15. Post-quantum digital signatures
-
-[Post-quantum digital signatures](https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/) — **johndcook.com** · 4 小时前 · ⭐ 15/30
-
-> Post-quantum digital signatures
-
----
-
-*生成于 2026-12-22 17:17 | 扫描 83 源 → 获取 2599 篇 → 精选 15 篇*
+*生成于 2026-12-23 16:55 | 扫描 83 源 → 获取 2602 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
