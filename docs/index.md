@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-26
+# 📰 AI 博客每日精选 — 2026-12-27
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Quoting Sholto Douglas, Anthropic**
+🥇 **Publishing Git repos with a static site generator**
 
-[Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — simonwillison.net · 10 小时前 · 📝 其他
+[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — simonwillison.net · 4 小时前 · 📝 其他
 
-> Quoting Sholto Douglas, Anthropic
+> Publishing Git repos with a static site generator
 
-🥈 **Pelican brass band Christmas carols**
+🥈 **Endings and Beginnings**
 
-[Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) — simonwillison.net · 1 天前 · 📝 其他
+[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — simonwillison.net · 4 小时前 · 📝 其他
 
-> Pelican brass band Christmas carols
+> Endings and Beginnings
 
-🥉 **How I build and release Datasette plugins (Datasette Advent Day 25)**
+🥉 **You Can't Force People to Fix Things: An Interview with Colin Percival**
 
-[How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) — simonwillison.net · 1 天前 · 📝 其他
+[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — simonwillison.net · 6 小时前 · 📝 其他
 
-> How I build and release Datasette plugins (Datasette Advent Day 25)
+> You Can't Force People to Fix Things: An Interview with Colin Percival
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 83/92 | 2584 篇 → 17 篇 | 48h | **15 篇** |
+| 82/92 | 2573 篇 → 17 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. Quoting Sholto Douglas, Anthropic
+### 1. Publishing Git repos with a static site generator
 
-[Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — **simonwillison.net** · 10 小时前 · ⭐ 15/30
+[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — **simonwillison.net** · 4 小时前 · ⭐ 15/30
+
+> Publishing Git repos with a static site generator
+
+---
+
+### 2. Endings and Beginnings
+
+[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — **simonwillison.net** · 4 小时前 · ⭐ 15/30
+
+> Endings and Beginnings
+
+---
+
+### 3. You Can't Force People to Fix Things: An Interview with Colin Percival
+
+[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — **simonwillison.net** · 6 小时前 · ⭐ 15/30
+
+> You Can't Force People to Fix Things: An Interview with Colin Percival
+
+---
+
+### 4. Quoting Sholto Douglas, Anthropic
+
+[Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Quoting Sholto Douglas, Anthropic
 
 ---
 
-### 2. Pelican brass band Christmas carols
+### 5. Managers, here's why you should still hire human engineers
 
-[Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) — **seangoedecke.com** · 16 小时前 · ⭐ 15/30
 
-> Pelican brass band Christmas carols
-
----
-
-### 3. How I build and release Datasette plugins (Datasette Advent Day 25)
-
-[How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> How I build and release Datasette plugins (Datasette Advent Day 25)
+> Managers, here's why you should still hire human engineers
 
 ---
 
-### 4. datasette-sparklines 0.1
+### 6. ★ Textism, Retooled and Rejoiced
 
-[datasette-sparklines 0.1](https://simonwillison.net/2026/Dec/25/datasette-sparklines/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced) — **daringfireball.net** · 17 小时前 · ⭐ 15/30
 
-> datasette-sparklines 0.1
-
----
-
-### 5. Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
-
-[Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)
+> ★ Textism, Retooled and Rejoiced
 
 ---
 
-### 6. AI Videos are just like Six Seven
+### 7. AI Videos are a lot like Six Seven
 
-[AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven) — **idiallo.com** · 7 小时前 · ⭐ 15/30
+[AI Videos are a lot like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven) — **idiallo.com** · 1 天前 · ⭐ 15/30
 
-> AI Videos are just like Six Seven
-
----
-
-### 7. Watch the watch!
-
-[Watch the watch!](https://garymarcus.substack.com/p/watch-the-watch) — **garymarcus.substack.com** · 1 天前 · ⭐ 15/30
-
-> Watch the watch!
+> AI Videos are a lot like Six Seven
 
 ---
 
-### 8. Good Integers
+### 8. "Goodbye, World!" A funeral for coding
 
-[Good Integers](https://www.johndcook.com/blog/2026/12/26/good-integers/) — **johndcook.com** · 2 小时前 · ⭐ 15/30
+["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) — **shkspr.mobi** · 4 小时前 · ⭐ 15/30
+
+> "Goodbye, World!" A funeral for coding
+
+---
+
+### 9. Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆
+
+[Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆](https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
+
+> Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆
+
+---
+
+### 10. Endings and Beginnings
+
+[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) — **lucumr.pocoo.org** · 16 小时前 · ⭐ 15/30
+
+> Endings and Beginnings
+
+---
+
+### 11. Widest possible Möbius strip
+
+[Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/) — **johndcook.com** · 23 小时前 · ⭐ 15/30
+
+> Widest possible Möbius strip
+
+---
+
+### 12. Good Integers
+
+[Good Integers](https://www.johndcook.com/blog/2026/12/26/good-integers/) — **johndcook.com** · 1 天前 · ⭐ 15/30
 
 > Good Integers
 
 ---
 
-### 9. Solving configuration issues
+### 13. Solving configuration issues
 
-[Solving configuration issues](https://www.johndcook.com/blog/2026/12/26/configuration-issue/) — **johndcook.com** · 2 小时前 · ⭐ 15/30
+[Solving configuration issues](https://www.johndcook.com/blog/2026/12/26/configuration-issue/) — **johndcook.com** · 1 天前 · ⭐ 15/30
 
 > Solving configuration issues
 
 ---
 
-### 10. This Week in Package Management: 26 December 2026
+### 14. This Week in Package Management: 26 December 2026
 
-[This Week in Package Management: 26 December 2026](https://nesbitt.io/2026/12/26/this-week-in-package-management.html) — **nesbitt.io** · 5 小时前 · ⭐ 15/30
+[This Week in Package Management: 26 December 2026](https://nesbitt.io/2026/12/26/this-week-in-package-management.html) — **nesbitt.io** · 1 天前 · ⭐ 15/30
 
 > This Week in Package Management: 26 December 2026
 
 ---
 
-### 11. Top Construction Physics Posts of 2026, and Suggest a Post Idea
+### 15. Top Construction Physics Posts of 2026, and Suggest a Post Idea
 
-[Top Construction Physics Posts of 2026, and Suggest a Post Idea](https://www.construction-physics.com/p/top-construction-physics-posts-of) — **construction-physics.com** · 2 小时前 · ⭐ 15/30
+[Top Construction Physics Posts of 2026, and Suggest a Post Idea](https://www.construction-physics.com/p/top-construction-physics-posts-of) — **construction-physics.com** · 1 天前 · ⭐ 15/30
 
 > Top Construction Physics Posts of 2026, and Suggest a Post Idea
 
 ---
 
-### 12. Dec '26 Notes
-
-[Dec '26 Notes](https://susam.net/26l.html) — **susam.net** · -1923 分钟前 · ⭐ 15/30
-
-> Dec '26 Notes
-
----
-
-### 13. Convert PS/2 to USB
-
-[Convert PS/2 to USB](https://dfarq.homeip.net/convert-ps-2-to-usb/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=convert-ps-2-to-usb) — **dfarq.homeip.net** · 3 小时前 · ⭐ 15/30
-
-> Convert PS/2 to USB
-
----
-
-### 14. Time names the computer its person of the year, 1982
-
-[Time names the computer its person of the year, 1982](https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=time-names-the-computer-its-person-of-the-year-1982) — **dfarq.homeip.net** · 1 天前 · ⭐ 15/30
-
-> Time names the computer its person of the year, 1982
-
----
-
-### 15. Another Southern Hemisphere classic computer Christmas
-
-[Another Southern Hemisphere classic computer Christmas](https://oldvcr.blogspot.com/feeds/3551549450113257889/comments/default) — **oldvcr.blogspot.com** · 1 天前 · ⭐ 15/30
-
-> Another Southern Hemisphere classic computer Christmas
-
----
-
-*生成于 2026-12-26 15:57 | 扫描 83 源 → 获取 2584 篇 → 精选 15 篇*
+*生成于 2026-12-27 16:42 | 扫描 82 源 → 获取 2573 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
