@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-28
+# 📰 AI 博客每日精选 — 2026-12-29
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Publishing Git repos with a static site generator**
+🥇 **How Anthropic Runs**
 
-[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — simonwillison.net · 1 天前 · 📝 其他
+[How Anthropic Runs](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) — daringfireball.net · 2 小时前 · 📝 其他
 
-> Publishing Git repos with a static site generator
+> How Anthropic Runs
 
-🥈 **Endings and Beginnings**
+🥈 **In the Bunker With Larry David**
 
-[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — simonwillison.net · 1 天前 · 📝 其他
+[In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf) — daringfireball.net · 17 小时前 · 📝 其他
 
-> Endings and Beginnings
+> In the Bunker With Larry David
 
-🥉 **You Can't Force People to Fix Things: An Interview with Colin Percival**
+🥉 **[Sponsor] Copilot Money**
 
-[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — simonwillison.net · 1 天前 · 📝 其他
+[[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_122826&amp;promo=DARING) — daringfireball.net · 19 小时前 · 📝 其他
 
-> You Can't Force People to Fix Things: An Interview with Colin Percival
+> [Sponsor] Copilot Money
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 86/92 | 2658 篇 → 18 篇 | 48h | **15 篇** |
+| 83/92 | 2605 篇 → 17 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,55 +46,47 @@ pie showData
 
 ## 📝 其他
 
-### 1. Publishing Git repos with a static site generator
+### 1. How Anthropic Runs
 
-[Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[How Anthropic Runs](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
 
-> Publishing Git repos with a static site generator
-
----
-
-### 2. Endings and Beginnings
-
-[Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Endings and Beginnings
+> How Anthropic Runs
 
 ---
 
-### 3. You Can't Force People to Fix Things: An Interview with Colin Percival
+### 2. In the Bunker With Larry David
 
-[You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf) — **daringfireball.net** · 17 小时前 · ⭐ 15/30
 
-> You Can't Force People to Fix Things: An Interview with Colin Percival
-
----
-
-### 4. Managers, here's why you should still hire human engineers
-
-[Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) — **seangoedecke.com** · 1 天前 · ⭐ 15/30
-
-> Managers, here's why you should still hire human engineers
+> In the Bunker With Larry David
 
 ---
 
-### 5. Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’
+### 3. [Sponsor] Copilot Money
 
-[Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
+[[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_122826&amp;promo=DARING) — **daringfireball.net** · 19 小时前 · ⭐ 15/30
+
+> [Sponsor] Copilot Money
+
+---
+
+### 4. Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’
+
+[Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’
 
 ---
 
-### 6. World Leaders Tweet on X Regarding the U.S. Attack on Cuba
+### 5. World Leaders Tweet on X Regarding the U.S. Attack on Cuba
 
-[World Leaders Tweet on X Regarding the U.S. Attack on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction) — **daringfireball.net** · 4 小时前 · ⭐ 15/30
+[World Leaders Tweet on X Regarding the U.S. Attack on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > World Leaders Tweet on X Regarding the U.S. Attack on Cuba
 
 ---
 
-### 7. Queue
+### 6. Queue
 
 [Queue](https://queue.community/?ref=df-post) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
@@ -102,63 +94,63 @@ pie showData
 
 ---
 
-### 8. ★ Textism, Retooled and Rejoiced
+### 7. Nobody Complains About Freedom of Speech
 
-[★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> ★ Textism, Retooled and Rejoiced
-
----
-
-### 9. Nobody Complains About Freedom of Speech
-
-[Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation) — **idiallo.com** · 17 小时前 · ⭐ 15/30
+[Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation) — **idiallo.com** · 1 天前 · ⭐ 15/30
 
 > Nobody Complains About Freedom of Speech
 
 ---
 
-### 10. Endings and Beginnings
+### 8. Game Review: Split Fiction ★★★☆☆
 
-[Endings and Beginnings](https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/) — **lucumr.pocoo.org** · 1 天前 · ⭐ 15/30
+[Game Review: Split Fiction ★★★☆☆](https://shkspr.mobi/blog/2026/12/game-review-split-fiction/) — **shkspr.mobi** · 5 小时前 · ⭐ 15/30
 
-> Endings and Beginnings
-
----
-
-### 11. Anthropic has lost the plot
-
-[Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) — **garymarcus.substack.com** · 7 小时前 · ⭐ 15/30
-
-> Anthropic has lost the plot
+> Game Review: Split Fiction ★★★☆☆
 
 ---
 
-### 12. Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting
+### 9. Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪
 
-[Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting](https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen) — **garymarcus.substack.com** · 1 天前 · ⭐ 15/30
+[Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
 
-> Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting
+> Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪
 
 ---
 
-### 13. Top 10 posts of 2026
+### 10. Site updates
 
-[Top 10 posts of 2026](https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/) — **johndcook.com** · 5 小时前 · ⭐ 15/30
+[Site updates](https://www.johndcook.com/blog/2026/12/29/site-updates/) — **johndcook.com** · 39 分钟前 · ⭐ 15/30
+
+> Site updates
+
+---
+
+### 11. Top 10 posts of 2026
+
+[Top 10 posts of 2026](https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/) — **johndcook.com** · 1 天前 · ⭐ 15/30
 
 > Top 10 posts of 2026
 
 ---
 
-### 14. Happy Holidays!
+### 12. Simple VM isolation for agents on macOS
 
-[Happy Holidays!](https://susam.net/fc.html) — **susam.net** · 1 天前 · ⭐ 15/30
+[Simple VM isolation for agents on macOS](https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos) — **rakhim.exotext.com** · 17 小时前 · ⭐ 15/30
 
-> Happy Holidays!
+> Simple VM isolation for agents on macOS
 
 ---
 
-### 15. Making Things vs. Saying Things
+### 13. One-liner for percentile annotations
+
+[One-liner for percentile annotations](https://entropicthoughts.com/percentile-annotations-oneliner) — **entropicthoughts.com** · 18 小时前 · ⭐ 15/30
+
+> One-liner for percentile annotations
+
+---
+
+### 14. Making Things vs. Saying Things
 
 [Making Things vs. Saying Things](https://blog.jim-nielsen.com/2026/making-vs-saying/) — **blog.jim-nielsen.com** · 1 天前 · ⭐ 15/30
 
@@ -166,6 +158,14 @@ pie showData
 
 ---
 
-*生成于 2026-12-28 20:25 | 扫描 86 源 → 获取 2658 篇 → 精选 15 篇*
+### 15. What happened to Abit motherboards
+
+[What happened to Abit motherboards](https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=what-happened-to-abit-motherboards) — **dfarq.homeip.net** · 5 小时前 · ⭐ 15/30
+
+> What happened to Abit motherboards
+
+---
+
+*生成于 2026-12-29 17:36 | 扫描 83 源 → 获取 2605 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
