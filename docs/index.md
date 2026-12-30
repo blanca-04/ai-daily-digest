@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-29
+# 📰 AI 博客每日精选 — 2026-12-30
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **How Anthropic Runs**
+🥇 **Quoting Helen Toner**
 
-[How Anthropic Runs](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) — daringfireball.net · 2 小时前 · 📝 其他
+[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — simonwillison.net · 7 小时前 · 📝 其他
 
-> How Anthropic Runs
+> Quoting Helen Toner
 
-🥈 **In the Bunker With Larry David**
+🥈 **Jarvis**
 
-[In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf) — daringfireball.net · 17 小时前 · 📝 其他
+[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — simonwillison.net · 18 小时前 · 📝 其他
 
-> In the Bunker With Larry David
+> Jarvis
 
-🥉 **[Sponsor] Copilot Money**
+🥉 **Quoting Amos Wenger**
 
-[[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_122826&amp;promo=DARING) — daringfireball.net · 19 小时前 · 📝 其他
+[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — simonwillison.net · 19 小时前 · 📝 其他
 
-> [Sponsor] Copilot Money
+> Quoting Amos Wenger
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 83/92 | 2605 篇 → 17 篇 | 48h | **15 篇** |
+| 87/92 | 2679 篇 → 34 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. How Anthropic Runs
+### 1. Quoting Helen Toner
 
-[How Anthropic Runs](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
+[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — **simonwillison.net** · 7 小时前 · ⭐ 15/30
+
+> Quoting Helen Toner
+
+---
+
+### 2. Jarvis
+
+[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
+
+> Jarvis
+
+---
+
+### 3. Quoting Amos Wenger
+
+[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — **simonwillison.net** · 19 小时前 · ⭐ 15/30
+
+> Quoting Amos Wenger
+
+---
+
+### 4. Datasette video advent calendar retrospective
+
+[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — **simonwillison.net** · 23 小时前 · ⭐ 15/30
+
+> Datasette video advent calendar retrospective
+
+---
+
+### 5. Happy 17th Birthday to KrebsOnSecurity.com
+
+[Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — **krebsonsecurity.com** · 21 小时前 · ⭐ 15/30
+
+> Happy 17th Birthday to KrebsOnSecurity.com
+
+---
+
+### 6. ‘Clear and Present Danger: The AI Broligarchy’
+
+[‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
+
+> ‘Clear and Present Danger: The AI Broligarchy’
+
+---
+
+### 7. The Bull Case for Siri Recap and Live Rewind
+
+[The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
+
+> The Bull Case for Siri Recap and Live Rewind
+
+---
+
+### 8. David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
+
+[David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com) — **daringfireball.net** · 3 小时前 · ⭐ 15/30
+
+> David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
+
+---
+
+### 9. I Agree With This Part: ‘Humans Are So Stupid’
+
+[I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) — **daringfireball.net** · 19 小时前 · ⭐ 15/30
+
+> I Agree With This Part: ‘Humans Are So Stupid’
+
+---
+
+### 10. You Can’t Reorder StandBy Faces, Either
+
+[You Can’t Reorder StandBy Faces, Either](https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios) — **daringfireball.net** · 22 小时前 · ⭐ 15/30
+
+> You Can’t Reorder StandBy Faces, Either
+
+---
+
+### 11. There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be
+
+[There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be](https://mbbischoff.com/radars/FB26086302/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+
+> There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be
+
+---
+
+### 12. Follow-Up on Last Month’s 1Password Breach
+
+[Follow-Up on Last Month’s 1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+
+> Follow-Up on Last Month’s 1Password Breach
+
+---
+
+### 13. Trust in Claude Is Eroding
+
+[Trust in Claude Is Eroding](https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+
+> Trust in Claude Is Eroding
+
+---
+
+### 14. ★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered
+
+[★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered](https://daringfireball.net/2026/12/anthropic_claude_spyware) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+
+> ★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered
+
+---
+
+### 15. How Anthropic Runs
+
+[How Anthropic Runs](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > How Anthropic Runs
 
 ---
 
-### 2. In the Bunker With Larry David
-
-[In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf) — **daringfireball.net** · 17 小时前 · ⭐ 15/30
-
-> In the Bunker With Larry David
-
----
-
-### 3. [Sponsor] Copilot Money
-
-[[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_122826&amp;promo=DARING) — **daringfireball.net** · 19 小时前 · ⭐ 15/30
-
-> [Sponsor] Copilot Money
-
----
-
-### 4. Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’
-
-[Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’
-
----
-
-### 5. World Leaders Tweet on X Regarding the U.S. Attack on Cuba
-
-[World Leaders Tweet on X Regarding the U.S. Attack on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> World Leaders Tweet on X Regarding the U.S. Attack on Cuba
-
----
-
-### 6. Queue
-
-[Queue](https://queue.community/?ref=df-post) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> Queue
-
----
-
-### 7. Nobody Complains About Freedom of Speech
-
-[Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation) — **idiallo.com** · 1 天前 · ⭐ 15/30
-
-> Nobody Complains About Freedom of Speech
-
----
-
-### 8. Game Review: Split Fiction ★★★☆☆
-
-[Game Review: Split Fiction ★★★☆☆](https://shkspr.mobi/blog/2026/12/game-review-split-fiction/) — **shkspr.mobi** · 5 小时前 · ⭐ 15/30
-
-> Game Review: Split Fiction ★★★☆☆
-
----
-
-### 9. Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪
-
-[Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪](https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
-
-> Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪
-
----
-
-### 10. Site updates
-
-[Site updates](https://www.johndcook.com/blog/2026/12/29/site-updates/) — **johndcook.com** · 39 分钟前 · ⭐ 15/30
-
-> Site updates
-
----
-
-### 11. Top 10 posts of 2026
-
-[Top 10 posts of 2026](https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/) — **johndcook.com** · 1 天前 · ⭐ 15/30
-
-> Top 10 posts of 2026
-
----
-
-### 12. Simple VM isolation for agents on macOS
-
-[Simple VM isolation for agents on macOS](https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos) — **rakhim.exotext.com** · 17 小时前 · ⭐ 15/30
-
-> Simple VM isolation for agents on macOS
-
----
-
-### 13. One-liner for percentile annotations
-
-[One-liner for percentile annotations](https://entropicthoughts.com/percentile-annotations-oneliner) — **entropicthoughts.com** · 18 小时前 · ⭐ 15/30
-
-> One-liner for percentile annotations
-
----
-
-### 14. Making Things vs. Saying Things
-
-[Making Things vs. Saying Things](https://blog.jim-nielsen.com/2026/making-vs-saying/) — **blog.jim-nielsen.com** · 1 天前 · ⭐ 15/30
-
-> Making Things vs. Saying Things
-
----
-
-### 15. What happened to Abit motherboards
-
-[What happened to Abit motherboards](https://dfarq.homeip.net/what-happened-to-abit-motherboards/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=what-happened-to-abit-motherboards) — **dfarq.homeip.net** · 5 小时前 · ⭐ 15/30
-
-> What happened to Abit motherboards
-
----
-
-*生成于 2026-12-29 17:36 | 扫描 83 源 → 获取 2605 篇 → 精选 15 篇*
+*生成于 2026-12-30 20:20 | 扫描 87 源 → 获取 2679 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
