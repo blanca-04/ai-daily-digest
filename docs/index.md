@@ -2,7 +2,7 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-30
+# 📰 AI 博客每日精选 — 2026-12-31
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
@@ -10,19 +10,19 @@ title: AI Daily Digest
 
 🥇 **Quoting Helen Toner**
 
-[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — simonwillison.net · 7 小时前 · 📝 其他
+[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — simonwillison.net · 1 天前 · 📝 其他
 
 > Quoting Helen Toner
 
 🥈 **Jarvis**
 
-[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — simonwillison.net · 18 小时前 · 📝 其他
+[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — simonwillison.net · 1 天前 · 📝 其他
 
 > Jarvis
 
 🥉 **Quoting Amos Wenger**
 
-[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — simonwillison.net · 19 小时前 · 📝 其他
+[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — simonwillison.net · 1 天前 · 📝 其他
 
 > Quoting Amos Wenger
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 87/92 | 2679 篇 → 34 篇 | 48h | **15 篇** |
+| 83/92 | 2607 篇 → 36 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -48,7 +48,7 @@ pie showData
 
 ### 1. Quoting Helen Toner
 
-[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — **simonwillison.net** · 7 小时前 · ⭐ 15/30
+[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Quoting Helen Toner
 
@@ -56,7 +56,7 @@ pie showData
 
 ### 2. Jarvis
 
-[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
+[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Jarvis
 
@@ -64,7 +64,7 @@ pie showData
 
 ### 3. Quoting Amos Wenger
 
-[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — **simonwillison.net** · 19 小时前 · ⭐ 15/30
+[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Quoting Amos Wenger
 
@@ -72,61 +72,85 @@ pie showData
 
 ### 4. Datasette video advent calendar retrospective
 
-[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — **simonwillison.net** · 23 小时前 · ⭐ 15/30
+[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
 
 > Datasette video advent calendar retrospective
 
 ---
 
-### 5. Happy 17th Birthday to KrebsOnSecurity.com
+### 5. Wake-on-LAN on a Raspberry Pi 5 (macOS only)
 
-[Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — **krebsonsecurity.com** · 21 小时前 · ⭐ 15/30
+[Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) — **jeffgeerling.com** · 2 小时前 · ⭐ 15/30
+
+> Wake-on-LAN on a Raspberry Pi 5 (macOS only)
+
+---
+
+### 6. Happy 17th Birthday to KrebsOnSecurity.com
+
+[Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — **krebsonsecurity.com** · 1 天前 · ⭐ 15/30
 
 > Happy 17th Birthday to KrebsOnSecurity.com
 
 ---
 
-### 6. ‘Clear and Present Danger: The AI Broligarchy’
+### 7. Kieran Healy: ‘Cars and Income in New York City’
 
-[‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
+[Kieran Healy: ‘Cars and Income in New York City’](https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) — **daringfireball.net** · 3 小时前 · ⭐ 15/30
+
+> Kieran Healy: ‘Cars and Income in New York City’
+
+---
+
+### 8. The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks
+
+[The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) — **daringfireball.net** · 19 小时前 · ⭐ 15/30
+
+> The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks
+
+---
+
+### 9. ‘Clear and Present Danger: The AI Broligarchy’
+
+[‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) — **daringfireball.net** · 23 小时前 · ⭐ 15/30
 
 > ‘Clear and Present Danger: The AI Broligarchy’
 
 ---
 
-### 7. The Bull Case for Siri Recap and Live Rewind
+### 10. The Bull Case for Siri Recap and Live Rewind
 
-[The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe) — **daringfireball.net** · 2 小时前 · ⭐ 15/30
+[The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > The Bull Case for Siri Recap and Live Rewind
 
 ---
 
-### 8. David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
+### 11. David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
 
-[David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com) — **daringfireball.net** · 3 小时前 · ⭐ 15/30
+[David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
 
 ---
 
-### 9. I Agree With This Part: ‘Humans Are So Stupid’
+### 12. I Agree With This Part: ‘Humans Are So Stupid’
 
-[I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) — **daringfireball.net** · 19 小时前 · ⭐ 15/30
+[I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > I Agree With This Part: ‘Humans Are So Stupid’
 
 ---
 
-### 10. You Can’t Reorder StandBy Faces, Either
+### 13. You Can’t Reorder StandBy Faces, Either
 
-[You Can’t Reorder StandBy Faces, Either](https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios) — **daringfireball.net** · 22 小时前 · ⭐ 15/30
+[You Can’t Reorder StandBy Faces, Either](https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > You Can’t Reorder StandBy Faces, Either
 
 ---
 
-### 11. There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be
+### 14. There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be
 
 [There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be](https://mbbischoff.com/radars/FB26086302/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
@@ -134,7 +158,7 @@ pie showData
 
 ---
 
-### 12. Follow-Up on Last Month’s 1Password Breach
+### 15. Follow-Up on Last Month’s 1Password Breach
 
 [Follow-Up on Last Month’s 1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
@@ -142,30 +166,6 @@ pie showData
 
 ---
 
-### 13. Trust in Claude Is Eroding
-
-[Trust in Claude Is Eroding](https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> Trust in Claude Is Eroding
-
----
-
-### 14. ★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered
-
-[★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered](https://daringfireball.net/2026/12/anthropic_claude_spyware) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> ★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered
-
----
-
-### 15. How Anthropic Runs
-
-[How Anthropic Runs](https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> How Anthropic Runs
-
----
-
-*生成于 2026-12-30 20:20 | 扫描 87 源 → 获取 2679 篇 → 精选 15 篇*
+*生成于 2026-12-31 17:34 | 扫描 83 源 → 获取 2607 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
