@@ -2,29 +2,29 @@
 layout: default
 title: AI Daily Digest
 ---
-# 📰 AI 博客每日精选 — 2026-12-31
+# 📰 AI 博客每日精选 — 2027-01-01
 
 > 来自 Karpathy 推荐的 92 个顶级技术博客，AI 精选 Top 15
 
 ## 🏆 今日必读
 
-🥇 **Quoting Helen Toner**
+🥇 **Quoting Ben Collins**
 
-[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — simonwillison.net · 1 天前 · 📝 其他
+[Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) — simonwillison.net · 16 小时前 · 📝 其他
 
-> Quoting Helen Toner
+> Quoting Ben Collins
 
-🥈 **Jarvis**
+🥈 **unkernel**
 
-[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — simonwillison.net · 1 天前 · 📝 其他
+[unkernel](https://simonwillison.net/2026/Dec/31/unkernel/) — simonwillison.net · 18 小时前 · 📝 其他
 
-> Jarvis
+> unkernel
 
-🥉 **Quoting Amos Wenger**
+🥉 **Grok 5 and River-1-Base**
 
-[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — simonwillison.net · 1 天前 · 📝 其他
+[Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) — simonwillison.net · 18 小时前 · 📝 其他
 
-> Quoting Amos Wenger
+> Grok 5 and River-1-Base
 
 ---
 
@@ -32,7 +32,7 @@ title: AI Daily Digest
 
 | 扫描源 | 抓取文章 | 时间范围 | 精选 |
 |:---:|:---:|:---:|:---:|
-| 83/92 | 2607 篇 → 36 篇 | 48h | **15 篇** |
+| 82/92 | 2577 篇 → 28 篇 | 48h | **15 篇** |
 
 ### 分类分布
 
@@ -46,126 +46,126 @@ pie showData
 
 ## 📝 其他
 
-### 1. Quoting Helen Toner
+### 1. Quoting Ben Collins
 
-[Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) — **simonwillison.net** · 16 小时前 · ⭐ 15/30
 
-> Quoting Helen Toner
-
----
-
-### 2. Jarvis
-
-[Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Jarvis
+> Quoting Ben Collins
 
 ---
 
-### 3. Quoting Amos Wenger
+### 2. unkernel
 
-[Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
+[unkernel](https://simonwillison.net/2026/Dec/31/unkernel/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
 
-> Quoting Amos Wenger
-
----
-
-### 4. Datasette video advent calendar retrospective
-
-[Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — **simonwillison.net** · 1 天前 · ⭐ 15/30
-
-> Datasette video advent calendar retrospective
+> unkernel
 
 ---
 
-### 5. Wake-on-LAN on a Raspberry Pi 5 (macOS only)
+### 3. Grok 5 and River-1-Base
 
-[Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) — **jeffgeerling.com** · 2 小时前 · ⭐ 15/30
+[Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) — **simonwillison.net** · 18 小时前 · ⭐ 15/30
+
+> Grok 5 and River-1-Base
+
+---
+
+### 4. Wake-on-LAN on a Raspberry Pi 5 (macOS only)
+
+[Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) — **jeffgeerling.com** · 1 天前 · ⭐ 15/30
 
 > Wake-on-LAN on a Raspberry Pi 5 (macOS only)
 
 ---
 
-### 6. Happy 17th Birthday to KrebsOnSecurity.com
+### 5. Windfall: AMD and Nvidia GPU Driver for Apple Silicon
 
-[Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — **krebsonsecurity.com** · 1 天前 · ⭐ 15/30
+[Windfall: AMD and Nvidia GPU Driver for Apple Silicon](https://www.jeffgeerling.com/blog/2026/windfall-gpu-driver-for-macos/) — **jeffgeerling.com** · 1 天前 · ⭐ 15/30
 
-> Happy 17th Birthday to KrebsOnSecurity.com
+> Windfall: AMD and Nvidia GPU Driver for Apple Silicon
 
 ---
 
-### 7. Kieran Healy: ‘Cars and Income in New York City’
+### 6. Moral mazes in big tech companies
 
-[Kieran Healy: ‘Cars and Income in New York City’](https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) — **daringfireball.net** · 3 小时前 · ⭐ 15/30
+[Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/) — **seangoedecke.com** · 17 小时前 · ⭐ 15/30
+
+> Moral mazes in big tech companies
+
+---
+
+### 7. ★ The Ten Badge Commandments
+
+[★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments) — **daringfireball.net** · 21 小时前 · ⭐ 15/30
+
+> ★ The Ten Badge Commandments
+
+---
+
+### 8. Kieran Healy: ‘Cars and Income in New York City’
+
+[Kieran Healy: ‘Cars and Income in New York City’](https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > Kieran Healy: ‘Cars and Income in New York City’
 
 ---
 
-### 8. The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks
+### 9. The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks
 
-[The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) — **daringfireball.net** · 19 小时前 · ⭐ 15/30
+[The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks
 
 ---
 
-### 9. ‘Clear and Present Danger: The AI Broligarchy’
+### 10. ‘Clear and Present Danger: The AI Broligarchy’
 
-[‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) — **daringfireball.net** · 23 小时前 · ⭐ 15/30
+[‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) — **daringfireball.net** · 1 天前 · ⭐ 15/30
 
 > ‘Clear and Present Danger: The AI Broligarchy’
 
 ---
 
-### 10. The Bull Case for Siri Recap and Live Rewind
+### 11. My 2026 Web Traffic
 
-[The Bull Case for Siri Recap and Live Rewind](https://www.curbcuts.co/blog/2026-12-21-emx7fbypzoobjghkpmud9944bguufe) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[My 2026 Web Traffic](https://idiallo.com/blog/my-2026-web-traffic) — **idiallo.com** · 17 小时前 · ⭐ 15/30
 
-> The Bull Case for Siri Recap and Live Rewind
-
----
-
-### 11. David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
-
-[David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions](https://www.propublica.org/article/david-ortiz-interview-dominican-baseball-santo-caraballo?ref=cupofcoffeenews.com) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> David Ortiz, Red Sox Legend, Embroiled in Usury Partnership Scamming Dominican Teens Out of Millions
+> My 2026 Web Traffic
 
 ---
 
-### 12. I Agree With This Part: ‘Humans Are So Stupid’
+### 12. You Were Never Getting That Job
 
-[I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job) — **idiallo.com** · 18 小时前 · ⭐ 15/30
 
-> I Agree With This Part: ‘Humans Are So Stupid’
-
----
-
-### 13. You Can’t Reorder StandBy Faces, Either
-
-[You Can’t Reorder StandBy Faces, Either](https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> You Can’t Reorder StandBy Faces, Either
+> You Were Never Getting That Job
 
 ---
 
-### 14. There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be
+### 13. I was about to delete Ladybird, but they added extensions
 
-[There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be](https://mbbischoff.com/radars/FB26086302/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
+[I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions) — **idiallo.com** · 1 天前 · ⭐ 15/30
 
-> There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be
-
----
-
-### 15. Follow-Up on Last Month’s 1Password Breach
-
-[Follow-Up on Last Month’s 1Password Breach](https://mjtsai.com/blog/2026/12/28/1password-breach/) — **daringfireball.net** · 1 天前 · ⭐ 15/30
-
-> Follow-Up on Last Month’s 1Password Breach
+> I was about to delete Ladybird, but they added extensions
 
 ---
 
-*生成于 2026-12-31 17:34 | 扫描 83 源 → 获取 2607 篇 → 精选 15 篇*
+### 14. My ears are getting worse and disk space is getting more expensive
+
+[My ears are getting worse and disk space is getting more expensive](https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/) — **shkspr.mobi** · 5 小时前 · ⭐ 15/30
+
+> My ears are getting worse and disk space is getting more expensive
+
+---
+
+### 15. Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆
+
+[Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆](https://shkspr.mobi/blog/2026/12/upgrading-an-old-tv-to-bluetooth-with-the-es-bt30/) — **shkspr.mobi** · 1 天前 · ⭐ 15/30
+
+> Upgrading an old TV to Bluetooth with the ES-BT30 ★★★★☆
+
+---
+
+*生成于 2027-01-01 17:48 | 扫描 82 源 → 获取 2577 篇 → 精选 15 篇*
 *基于 [Hacker News Popularity Contest 2025](https://refactoringenglish.com/tools/hn-popularity/) RSS 源列表，由 [Andrej Karpathy](https://x.com/karpathy) 推荐*
 *由「懂点儿AI」制作，欢迎关注同名微信公众号获取更多 AI 实用技巧 💡*
